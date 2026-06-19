@@ -54,7 +54,7 @@ export default function Hero() {
 
         <Reveal delay={0.05}>
           <h1 className="mt-3 text-[40px] sm:text-[54px] md:text-[62px] font-extrabold leading-tight accent-silver title-soft-glow sheen text-center">
-            Finlyst — Coming Soon
+            Finlyst — Live on Web
           </h1>
         </Reveal>
 
@@ -74,17 +74,16 @@ export default function Hero() {
             viewport={{ once: true, amount: 0.2 }}
             className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-5"
           >
-            <button
+            {/* 🚀 Primary CTA Redirecting Straight into your App Subdomain */}
+            <a
+              href="https://app.finlystapp.com"
               className="relative inline-flex items-center justify-center px-7 py-3 rounded-full font-semibold text-white bg-gradient-to-r from-[#2F80ED] to-[#56CCF2] shadow-md hover:scale-[1.01] transition-transform text-lg"
-              onClick={() => {
-                const el = document.getElementById('waitlist');
-                if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-              }}
             >
               {/* CTA Glow */}
               <span aria-hidden="true" className="absolute inset-0 rounded-full bg-accent1/30 blur-lg opacity-40 animate-pulse -z-10" />
-              🚀 Join Waitlist & Claim Offer
-            </button>
+              🚀 Launch App (PWA)
+            </a>
+
             <button
               className="inline-flex items-center justify-center px-7 py-3 rounded-full font-semibold text-accent1 border border-accent1 bg-transparent shadow hover:scale-[1.01] transition-transform text-lg hover:border-[#56CCF2] hover:text-[#56CCF2] transition-all"
               onClick={() => {
